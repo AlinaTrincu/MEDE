@@ -1,0 +1,4 @@
+view,features,representation,selected_k_max_silhouette,representative_seed,silhouette_mean,silhouette_seed_sd,bootstrap_ari_mean,bootstrap_ari_sd,bootstrap_ari_seed_sd,isolation_forest_outlier_pct,ari_vs_combined
+ERA5_Land,t2m_c;precip_mm,UMAP 2D,3,51,0.45600632814986125,0.006082632515117771,0.9721117868978693,0.04761132789135406,0.01795373565152411,1.0,0.19671919768280238
+Combinat,water_km2;t2m_c;precip_mm;month_sin;month_cos,UMAP 2D,6,37,0.4990710889732194,0.030049221179426194,0.8898207093099874,0.10597982381269644,0.1051460849799955,1.0,1.0
+JRC,"water_km2(log1p, z-train)",1D univariate baseline,2,0,0.7994789205693587,0.0,0.9669403581217346,0.022081059706337527,,1.0,0.0012894454634787026
